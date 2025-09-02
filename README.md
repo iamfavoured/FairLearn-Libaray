@@ -34,3 +34,4 @@ We compare two approaches to fairness:
   - Then, different decision thresholds are applied per group to ensure fairness in outcomes.  
 - **Result**: A fairer model without retraining, but at the cost of potentially reduced accuracy.
 # FairLearn-Libaray
+# FairLearn-Libaray
